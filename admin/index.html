@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' https://lankapak.com blob: data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Lankapak admin</title><link rel="icon" href="../assets/img/icon-48.png"><link rel="stylesheet" href="../assets/css/site.css"><link rel="stylesheet" href="admin.css"></head>
+<body class="adm">
+<main class="door"><form class="box">
+<img src="../assets/img/apple.webp" alt="" width="64" height="67">
+<h1>Sign in</h1>
+<p>You sign in with a key from GitHub. Making one takes a minute.</p>
+<ol><li><a id="make" target="_blank" rel="noopener">Open the key page on GitHub</a>. The name and permission are already filled in.</li>
+<li>Under <strong>Repository access</strong>, choose <strong>Only select repositories</strong> and pick <strong id="repo"></strong>.</li>
+<li>Press <strong>Generate token</strong>, copy it and paste it here.</li></ol>
+<label>GitHub key<input id="key" type="password" required autocomplete="off" spellcheck="false"></label>
+<label class="check"><input id="keep" type="checkbox">Keep me signed in on this computer</label>
+<p class="err" role="alert" hidden></p>
+<button class="btn">Sign in</button>
+<button class="link" type="button" id="look">Look around without signing in</button>
+<p class="note">Treat the key like a password. Don’t send it to anyone or save it in a file on GitHub.</p>
+</form></main>
+<header class="abar" hidden><a class="brand" href="../index.html" target="_blank" rel="noopener"><img src="../assets/img/apple.webp" alt="" width="40" height="42">Lankapak admin</a>
+<a class="see" href="../index.html" target="_blank" rel="noopener">View website</a><button class="btn alt small" id="out" type="button">Sign out</button></header>
+<nav class="tabs" role="tablist" aria-label="Admin sections" hidden></nav>
+<main id="app"></main>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="pub" role="status" hidden><p></p><button class="btn" type="button">Publish</button></div>
+<script src="../assets/js/content.js"></script><script src="../assets/js/stalls.js"></script><script src="../assets/js/floorplan.js"></script><script src="github.js"></script>
+</body></html>
