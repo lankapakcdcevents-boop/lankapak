@@ -51,7 +51,7 @@ ul{margin:0;padding:0;list-style:none}
 .nav a.btn:hover{border-color:var(--magenta)}
 .menu{display:none}
 main{padding-top:var(--nav)}
-@media(max-width:1020px){
+@media(max-width:1200px){
   .menu{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:var(--ink);color:#fff;border:0;border-radius:3px;font:700 1rem var(--body);cursor:pointer}
   .nav{position:fixed;inset:var(--nav) 0 auto;display:none;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px var(--gut) 28px;border-bottom:2px solid var(--ink);max-height:calc(100dvh - var(--nav));overflow:auto}
   .nav.open{display:flex}
